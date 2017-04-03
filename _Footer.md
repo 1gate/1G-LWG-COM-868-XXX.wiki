@@ -1,6 +1,6 @@
 Notice : The products specifications provided in this wiki are subject to change without notice.
 
-Copyright © 2016 1GATE SAS – All Rights Reserved.
+Copyright © 2017 1GATE SAS – All Rights Reserved.
 
 The 1GATE logo is a registered trademark of 1GATE SAS.
 
